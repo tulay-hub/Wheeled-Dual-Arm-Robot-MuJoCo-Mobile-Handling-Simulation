@@ -1,4 +1,4 @@
-# 轮式双臂机器人｜H7 + H75 Pro 的 MuJoCo 移动操作仿真
+# 轮式双臂机器人MuJoCo 移动搬运仿真
 
 **Wheeled Dual-Arm Robot for RGB-D Mobile Manipulation**
 
