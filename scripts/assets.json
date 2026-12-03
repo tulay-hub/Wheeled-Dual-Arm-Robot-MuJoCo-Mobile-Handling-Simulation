@@ -1,0 +1,112 @@
+[
+  {
+    "path": "整机urdf/meshes/L1_Link.STL",
+    "sha256": "f34c8d8762ca1762adc5ef493b267bfcfa5c7dc862241e38d5a45caf05bffac3",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/L1_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/L2_Link.STL",
+    "sha256": "99af4b7dd8fbb81e74768b5ff9100a5e44512c888273ae5f59ab7c814b0c92a5",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/L2_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/L3_Link.STL",
+    "sha256": "000813a9ee6034338708d94efa35a743ec4bf16da39b8825b22a0fc0da8c12b2",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/L3_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/L4_Link.STL",
+    "sha256": "7c9686e3f8b3b665f6edeeb875c1e537d6db33a5493738fec44923800a9b16c6",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/L4_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/L5_Link.STL",
+    "sha256": "d9798ea5c6b34ea2eb218b8835193e47ebcacb16de5351e7d7ae6111f36c31da",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/L5_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/L6_Link.STL",
+    "sha256": "9354ec2e48fdf86cde5c11f5ca95093ce24abb7b97b46bb056a1f3f599c64aee",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/L6_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/L7_Link.STL",
+    "sha256": "de7c603aac7bc66450085b17a026bb0c380a35a1927f241d80abc4bcedb35823",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/L7_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/L8_Link.STL",
+    "sha256": "ea1a849423e0c4d810bcc8a0a9502bba8162c0c2c3457dddad06d523ecb28e55",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/L8_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/R1_Link.STL",
+    "sha256": "f04f52dd5ee9ee7c5a28573c4385aeeee209e99da28469d9a5c1892826326ea9",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/R1_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/R2_Link.STL",
+    "sha256": "57cd1f3a54c74ff5fd85e151e256ae82a52b6354289697cd79d130e6b1b01e86",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/R2_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/R3_Link.STL",
+    "sha256": "c3d21644cf3853d1bb999377339a2ff002f1f37e05a3af6a719752d9e9225497",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/R3_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/R4_Link.STL",
+    "sha256": "7555015dd419fdd8b2fe9e241cf4d2e6946deee32250d7b355dadd0cc0c86a98",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/R4_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/R5_Link.STL",
+    "sha256": "74002a1cffe43171d9ab26a5511b731e2c7215bd931898a02e394117b032e9b8",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/R5_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/R6_Link.STL",
+    "sha256": "186f4895a66c8118ce50fd1d1466f63d5a5c05390cc2557dab8cac3967e06465",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/R6_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/R7_Link.STL",
+    "sha256": "79c92569a974065ff2558391563ded71a725ec04facf2229b246a8a7b6942061",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/R7_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/R8_Link.STL",
+    "sha256": "47ebff54c82b9ec0f4ff366eb31581ef8280fb0dd978a2e931a2ba7d893d40b7",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/R8_Link.STL"
+  },
+  {
+    "path": "整机urdf/meshes/base_link.STL",
+    "sha256": "d01c90c1aa656a0603882ee1c69f10d042268bdbe8033b1b9c7889d88ad2bb06",
+    "url": "https://gitee.com/meng_fan_ji/lbot_arm_api/raw/4b5bf6ee4734766cb9d729b02b08383597786a17/lk_dual_arm_description/src/lk_h75_pro_dual_arm_description/meshes/base_link.STL"
+  },
+  {
+    "path": "openlet_sim/official_scene2/task2.xml",
+    "sha256": "029a1ee824e6c8846b2beb134070df2231569b7ca83bb5584d198484f1626916",
+    "url": "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/62de744c3de933ad269833a3d39545481e316ecf/src/data_challenge_simulator/models/biped_s400062/xml/task2.xml"
+  },
+  {
+    "path": "openlet_sim/official_scene2/task2_randomization.json",
+    "sha256": "5ec0816a09c0813d87153b4eb339e6ef1015c094fc8941a24cbeecf2ee0c6661",
+    "url": "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/62de744c3de933ad269833a3d39545481e316ecf/src/data_challenge_simulator/config/task2_randomization.json"
+  },
+  {
+    "path": "openlet_sim/official_scene2/textures/ground2.png",
+    "sha256": "dee17e5d51f59b78a89380c084557464bde0c9b50b46af81dac519413114ab91",
+    "url": "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/62de744c3de933ad269833a3d39545481e316ecf/src/kuavo_assets/models/biped_s400062/textures/ground2.png"
+  },
+  {
+    "path": "openlet_sim/official_scene2/textures/wall3.png",
+    "sha256": "c2c362a932a5f3244e5f9e088c921f3f4742d784166cb5ea6e5653f2e31f5443",
+    "url": "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/62de744c3de933ad269833a3d39545481e316ecf/src/kuavo_assets/models/biped_s400062/textures/wall3.png"
+  },
+  {
+    "path": "openlet_sim/official_scene2/textures/roof1.png",
+    "sha256": "13f464002ee352f7526c55a3bab4f91b0ec71f6887ba37ef4b1d1ed9a8c884bb",
+    "url": "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/62de744c3de933ad269833a3d39545481e316ecf/src/kuavo_assets/models/biped_s400062/textures/roof1.png"
+  }
+]

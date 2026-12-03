@@ -1,0 +1,2127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="h7_h75_whole_body">
+  <!--H7 calibrated chassis + H75 Pro. Mount pose is an adjustable geometric estimate.-->
+  <link name="base_footprint" />
+  <joint name="base_footprint_to_cad_base" type="fixed">
+    <parent link="base_footprint" />
+    <child link="base_link" />
+    <origin xyz="0.466894146462788 0.025 0.05015" rpy="0 0 0" />
+  </joint>
+  <link name="lidar_front_left_link">
+    <inertial>
+      <origin xyz="0 0 0.03" rpy="0 0 0" />
+      <mass value="0.265" />
+      <inertia ixx="0.00017280208333333337" iyy="0.00017280208333333337" izz="0.0001866041666666667" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lidar_front_left_foot">
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <box size="0.065 0.065 0.01" />
+      </geometry>
+      <material name="lidar_front_left_foot_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_core">
+      <origin xyz="0 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.045 0.026" />
+      </geometry>
+      <material name="lidar_front_left_core_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_fin_0">
+      <origin xyz="-0.03 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_front_left_fin_0_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_fin_1">
+      <origin xyz="-0.0225 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_front_left_fin_1_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_fin_2">
+      <origin xyz="-0.015 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_front_left_fin_2_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_fin_3">
+      <origin xyz="-0.0075 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_front_left_fin_3_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_fin_4">
+      <origin xyz="0 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_front_left_fin_4_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_fin_5">
+      <origin xyz="0.0075 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_front_left_fin_5_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_fin_6">
+      <origin xyz="0.015 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_front_left_fin_6_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_fin_7">
+      <origin xyz="0.0225 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_front_left_fin_7_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_fin_8">
+      <origin xyz="0.03 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_front_left_fin_8_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_ring">
+      <origin xyz="0 0 0.036" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029" length="0.006" />
+      </geometry>
+      <material name="lidar_front_left_ring_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_front_left_dome">
+      <origin xyz="0 0 0.034" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.026" />
+      </geometry>
+      <material name="lidar_front_left_dome_material">
+        <color rgba="0.025 0.19 0.24 1" />
+      </material>
+    </visual>
+    <collision name="lidar_front_left_envelope">
+      <origin xyz="0 0 0.03" rpy="0 0 0" />
+      <geometry>
+        <box size="0.065 0.065 0.06" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lidar_front_left_mount_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="lidar_front_left_link" />
+    <origin xyz="-0.221858811860954 0.164987938988138 0.114840068584272" rpy="-0.000812412755265612 -0.000852276135999475 0.791815027987925" />
+  </joint>
+  <link name="lidar_front_left_scan" />
+  <joint name="lidar_front_left_sensor_frame_joint" type="fixed">
+    <parent link="lidar_front_left_link" />
+    <child link="lidar_front_left_scan" />
+    <origin xyz="0 0 0.045" rpy="0 0 0" />
+  </joint>
+  <link name="lidar_rear_right_link">
+    <inertial>
+      <origin xyz="0 0 0.03" rpy="0 0 0" />
+      <mass value="0.265" />
+      <inertia ixx="0.00017280208333333337" iyy="0.00017280208333333337" izz="0.0001866041666666667" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lidar_rear_right_foot">
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <box size="0.065 0.065 0.01" />
+      </geometry>
+      <material name="lidar_rear_right_foot_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_core">
+      <origin xyz="0 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.045 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_core_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_fin_0">
+      <origin xyz="-0.03 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_fin_0_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_fin_1">
+      <origin xyz="-0.0225 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_fin_1_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_fin_2">
+      <origin xyz="-0.015 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_fin_2_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_fin_3">
+      <origin xyz="-0.0075 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_fin_3_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_fin_4">
+      <origin xyz="0 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_fin_4_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_fin_5">
+      <origin xyz="0.0075 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_fin_5_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_fin_6">
+      <origin xyz="0.015 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_fin_6_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_fin_7">
+      <origin xyz="0.0225 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_fin_7_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_fin_8">
+      <origin xyz="0.03 0 0.023" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.065 0.026" />
+      </geometry>
+      <material name="lidar_rear_right_fin_8_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_ring">
+      <origin xyz="0 0 0.036" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029" length="0.006" />
+      </geometry>
+      <material name="lidar_rear_right_ring_material">
+        <color rgba="0.65 0.68 0.7 1" />
+      </material>
+    </visual>
+    <visual name="lidar_rear_right_dome">
+      <origin xyz="0 0 0.034" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.026" />
+      </geometry>
+      <material name="lidar_rear_right_dome_material">
+        <color rgba="0.025 0.19 0.24 1" />
+      </material>
+    </visual>
+    <collision name="lidar_rear_right_envelope">
+      <origin xyz="0 0 0.03" rpy="0 0 0" />
+      <geometry>
+        <box size="0.065 0.065 0.06" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lidar_rear_right_mount_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="lidar_rear_right_link" />
+    <origin xyz="-0.712286720069849 -0.215129436874057 0.120574747486058" rpy="-0.00412877411310353 -0.0087271481849871 -2.36402499980949" />
+  </joint>
+  <link name="lidar_rear_right_scan" />
+  <joint name="lidar_rear_right_sensor_frame_joint" type="fixed">
+    <parent link="lidar_rear_right_link" />
+    <child link="lidar_rear_right_scan" />
+    <origin xyz="0 0 0.045" rpy="0 0 0" />
+  </joint>
+  <link name="camera_link">
+    <visual name="d435_front_housing">
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.09 0.025" />
+      </geometry>
+      <material name="d435_housing">
+        <color rgba="0.08 0.1 0.12 1" />
+      </material>
+    </visual>
+    <collision name="d435_front_housing">
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.09 0.025" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="camera_mount_calibrated" type="fixed">
+    <parent link="base_footprint" />
+    <child link="camera_link" />
+    <origin xyz="0.323110044038221 0.0417643150224202 0.193784721340249" rpy="-0.0046336528512363 0.112611383791297 -0.00895892805069344" />
+  </joint>
+  <link name="camera_depth_optical_frame" />
+  <joint name="camera_depth_optical_joint" type="fixed">
+    <parent link="camera_link" />
+    <child link="camera_depth_optical_frame" />
+    <origin xyz="0 0 0" rpy="-1.5707963267949 0 -1.5707963267949" />
+  </joint>
+  <link name="ultrasonic_left_front_link">
+    <inertial>
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <mass value="0.04" />
+      <inertia ixx="1.0946666666666668e-05" iyy="4.696666666666667e-06" izz="1.041666666666667e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="ultrasonic_left_front_body">
+      <origin xyz="-0.013 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.05 0.028" />
+      </geometry>
+      <material name="ultrasonic_left_front_body_material">
+        <color rgba="0.15 0.16 0.17 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_front_rim__1">
+      <origin xyz="-0.0015 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_left_front_rim__1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_front_transducer__1">
+      <origin xyz="-0.0016 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_left_front_transducer__1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_front_rim_1">
+      <origin xyz="-0.0015 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_left_front_rim_1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_front_transducer_1">
+      <origin xyz="-0.0016 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_left_front_transducer_1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_front_bracket">
+      <origin xyz="-0.0265 0 -0.058" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.06 0.15" />
+      </geometry>
+      <material name="ultrasonic_left_front_bracket_material">
+        <color rgba="0.43 0.45 0.47 1" />
+      </material>
+    </visual>
+    <collision name="ultrasonic_left_front_envelope">
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.05 0.028" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="ultrasonic_left_front_mount_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="ultrasonic_left_front_link" />
+    <origin xyz="-0.2768941465 0.225 0.135" rpy="0 0 1.570796327" />
+  </joint>
+  <link name="ultrasonic_left_front_range" />
+  <joint name="ultrasonic_left_front_sensor_frame_joint" type="fixed">
+    <parent link="ultrasonic_left_front_link" />
+    <child link="ultrasonic_left_front_range" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="ultrasonic_left_rear_link">
+    <inertial>
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <mass value="0.04" />
+      <inertia ixx="1.0946666666666668e-05" iyy="4.696666666666667e-06" izz="1.041666666666667e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="ultrasonic_left_rear_body">
+      <origin xyz="-0.013 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.05 0.028" />
+      </geometry>
+      <material name="ultrasonic_left_rear_body_material">
+        <color rgba="0.15 0.16 0.17 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_rear_rim__1">
+      <origin xyz="-0.0015 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_left_rear_rim__1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_rear_transducer__1">
+      <origin xyz="-0.0016 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_left_rear_transducer__1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_rear_rim_1">
+      <origin xyz="-0.0015 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_left_rear_rim_1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_rear_transducer_1">
+      <origin xyz="-0.0016 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_left_rear_transducer_1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_left_rear_bracket">
+      <origin xyz="-0.0265 0 -0.058" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.06 0.15" />
+      </geometry>
+      <material name="ultrasonic_left_rear_bracket_material">
+        <color rgba="0.43 0.45 0.47 1" />
+      </material>
+    </visual>
+    <collision name="ultrasonic_left_rear_envelope">
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.05 0.028" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="ultrasonic_left_rear_mount_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="ultrasonic_left_rear_link" />
+    <origin xyz="-0.6568941465 0.225 0.135" rpy="0 0 1.570796327" />
+  </joint>
+  <link name="ultrasonic_left_rear_range" />
+  <joint name="ultrasonic_left_rear_sensor_frame_joint" type="fixed">
+    <parent link="ultrasonic_left_rear_link" />
+    <child link="ultrasonic_left_rear_range" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="ultrasonic_right_front_link">
+    <inertial>
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <mass value="0.04" />
+      <inertia ixx="1.0946666666666668e-05" iyy="4.696666666666667e-06" izz="1.041666666666667e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="ultrasonic_right_front_body">
+      <origin xyz="-0.013 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.05 0.028" />
+      </geometry>
+      <material name="ultrasonic_right_front_body_material">
+        <color rgba="0.15 0.16 0.17 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_front_rim__1">
+      <origin xyz="-0.0015 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_right_front_rim__1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_front_transducer__1">
+      <origin xyz="-0.0016 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_right_front_transducer__1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_front_rim_1">
+      <origin xyz="-0.0015 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_right_front_rim_1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_front_transducer_1">
+      <origin xyz="-0.0016 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_right_front_transducer_1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_front_bracket">
+      <origin xyz="-0.0265 0 -0.058" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.06 0.15" />
+      </geometry>
+      <material name="ultrasonic_right_front_bracket_material">
+        <color rgba="0.43 0.45 0.47 1" />
+      </material>
+    </visual>
+    <collision name="ultrasonic_right_front_envelope">
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.05 0.028" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="ultrasonic_right_front_mount_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="ultrasonic_right_front_link" />
+    <origin xyz="-0.2768941465 -0.275 0.135" rpy="0 0 -1.570796327" />
+  </joint>
+  <link name="ultrasonic_right_front_range" />
+  <joint name="ultrasonic_right_front_sensor_frame_joint" type="fixed">
+    <parent link="ultrasonic_right_front_link" />
+    <child link="ultrasonic_right_front_range" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="ultrasonic_right_rear_link">
+    <inertial>
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <mass value="0.04" />
+      <inertia ixx="1.0946666666666668e-05" iyy="4.696666666666667e-06" izz="1.041666666666667e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="ultrasonic_right_rear_body">
+      <origin xyz="-0.013 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.05 0.028" />
+      </geometry>
+      <material name="ultrasonic_right_rear_body_material">
+        <color rgba="0.15 0.16 0.17 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_rear_rim__1">
+      <origin xyz="-0.0015 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_right_rear_rim__1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_rear_transducer__1">
+      <origin xyz="-0.0016 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_right_rear_transducer__1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_rear_rim_1">
+      <origin xyz="-0.0015 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_right_rear_rim_1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_rear_transducer_1">
+      <origin xyz="-0.0016 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_right_rear_transducer_1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_right_rear_bracket">
+      <origin xyz="-0.0265 0 -0.058" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.06 0.15" />
+      </geometry>
+      <material name="ultrasonic_right_rear_bracket_material">
+        <color rgba="0.43 0.45 0.47 1" />
+      </material>
+    </visual>
+    <collision name="ultrasonic_right_rear_envelope">
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.05 0.028" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="ultrasonic_right_rear_mount_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="ultrasonic_right_rear_link" />
+    <origin xyz="-0.6568941465 -0.275 0.135" rpy="0 0 -1.570796327" />
+  </joint>
+  <link name="ultrasonic_right_rear_range" />
+  <joint name="ultrasonic_right_rear_sensor_frame_joint" type="fixed">
+    <parent link="ultrasonic_right_rear_link" />
+    <child link="ultrasonic_right_rear_range" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="ultrasonic_front_center_link">
+    <inertial>
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <mass value="0.04" />
+      <inertia ixx="1.0946666666666668e-05" iyy="4.696666666666667e-06" izz="1.041666666666667e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="ultrasonic_front_center_body">
+      <origin xyz="-0.013 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.05 0.028" />
+      </geometry>
+      <material name="ultrasonic_front_center_body_material">
+        <color rgba="0.15 0.16 0.17 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_front_center_rim__1">
+      <origin xyz="-0.0015 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_front_center_rim__1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_front_center_transducer__1">
+      <origin xyz="-0.0016 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_front_center_transducer__1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_front_center_rim_1">
+      <origin xyz="-0.0015 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_front_center_rim_1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_front_center_transducer_1">
+      <origin xyz="-0.0016 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_front_center_transducer_1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_front_center_bracket">
+      <origin xyz="-0.0265 0 -0.058" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.06 0.15" />
+      </geometry>
+      <material name="ultrasonic_front_center_bracket_material">
+        <color rgba="0.43 0.45 0.47 1" />
+      </material>
+    </visual>
+    <collision name="ultrasonic_front_center_envelope">
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.05 0.028" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="ultrasonic_front_center_mount_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="ultrasonic_front_center_link" />
+    <origin xyz="-0.1618941465 -0.025 0.135" rpy="0 0 0" />
+  </joint>
+  <link name="ultrasonic_front_center_range" />
+  <joint name="ultrasonic_front_center_sensor_frame_joint" type="fixed">
+    <parent link="ultrasonic_front_center_link" />
+    <child link="ultrasonic_front_center_range" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="ultrasonic_rear_center_link">
+    <inertial>
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <mass value="0.04" />
+      <inertia ixx="1.0946666666666668e-05" iyy="4.696666666666667e-06" izz="1.041666666666667e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="ultrasonic_rear_center_body">
+      <origin xyz="-0.013 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.05 0.028" />
+      </geometry>
+      <material name="ultrasonic_rear_center_body_material">
+        <color rgba="0.15 0.16 0.17 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_rear_center_rim__1">
+      <origin xyz="-0.0015 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_rear_center_rim__1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_rear_center_transducer__1">
+      <origin xyz="-0.0016 -0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_rear_center_transducer__1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_rear_center_rim_1">
+      <origin xyz="-0.0015 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="ultrasonic_rear_center_rim_1_material">
+        <color rgba="0.32 0.34 0.35 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_rear_center_transducer_1">
+      <origin xyz="-0.0016 0.012 0" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+      </geometry>
+      <material name="ultrasonic_rear_center_transducer_1_material">
+        <color rgba="0.045 0.05 0.055 1" />
+      </material>
+    </visual>
+    <visual name="ultrasonic_rear_center_bracket">
+      <origin xyz="-0.0265 0 -0.058" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.06 0.15" />
+      </geometry>
+      <material name="ultrasonic_rear_center_bracket_material">
+        <color rgba="0.43 0.45 0.47 1" />
+      </material>
+    </visual>
+    <collision name="ultrasonic_rear_center_envelope">
+      <origin xyz="-0.0125 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.05 0.028" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="ultrasonic_rear_center_mount_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="ultrasonic_rear_center_link" />
+    <origin xyz="-0.7718941465 -0.025 0.135" rpy="0 0 3.141592654" />
+  </joint>
+  <link name="ultrasonic_rear_center_range" />
+  <joint name="ultrasonic_rear_center_sensor_frame_joint" type="fixed">
+    <parent link="ultrasonic_rear_center_link" />
+    <child link="ultrasonic_rear_center_range" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="d435_front_optical" />
+  <joint name="d435_front_optical_alias" type="fixed">
+    <parent link="camera_depth_optical_frame" />
+    <child link="d435_front_optical" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.466592785636049 -0.039021027869628 0.101560168434646" rpy="0 0 0" />
+      <mass value="52.8282097141402" />
+      <inertia ixx="0.565666601022778" ixy="-0.00319156694342397" ixz="-0.00201085669294088" iyy="0.986638571871328" iyz="-3.85843333211368E-05" izz="1.48172182857748" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/base_link_chassis.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/base_link_chassis.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="chassis_L_name_DLL">
+    <inertial>
+      <origin xyz="5.8651E-07 -0.0019875 8.43E-05" rpy="0 0 0" />
+      <mass value="5" />
+      <inertia ixx="0.0020492" ixy="9.9835E-09" ixz="-7.9254E-10" iyy="0.0036572" iyz="2.3723E-08" izz="0.0020491" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/L_name_DLL.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/L_name_DLL.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_L_DLL" type="continuous">
+    <origin xyz="-0.466894146462788 0.192 0.0325" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="chassis_L_name_DLL" />
+    <axis xyz="0 -1 0" />
+  </joint>
+  <link name="chassis_R_name_DLL">
+    <inertial>
+      <origin xyz="-5.8651E-07 0.0019875 8.43E-05" rpy="0 0 0" />
+      <mass value="5" />
+      <inertia ixx="0.0020492" ixy="9.9835E-09" ixz="7.9254E-10" iyy="0.0036572" iyz="-2.3723E-08" izz="0.0020491" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/R_name_DLL.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/R_name_DLL.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_R_DLL" type="continuous">
+    <origin xyz="-0.466894146462788 -0.242 0.0325" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="chassis_R_name_DLL" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="chassis_LF_NAME_LUN">
+    <inertial>
+      <origin xyz="-0.0105071481416302 -0.009943413332546 -0.0348039424373665" rpy="0 0 0" />
+      <mass value="0.330846357589012" />
+      <inertia ixx="0.000137056634516712" ixy="-3.93951649008413E-08" ixz="-1.81415932067142E-06" iyy="0.000127373345510057" iyz="-1.54329546896639E-08" izz="0.000126127566319281" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/LF_NAME_LUN.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.2 0.2 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/LF_NAME_LUN.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_LF_zhuan_lun" type="continuous">
+    <origin xyz="-0.216894146462788 0.17 0.0109999999999875" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="chassis_LF_NAME_LUN" />
+    <axis xyz="0 0 -1" />
+  </joint>
+  <link name="chassis_LF_XINGZOU">
+    <inertial>
+      <origin xyz="0.00802436210341867 -8.73509663363303E-05 0.0150969217909169" rpy="0 0 0" />
+      <mass value="0.14681580186519" />
+      <inertia ixx="4.60142290222462E-05" ixy="-3.69172435945534E-08" ixz="-1.92321572416216E-06" iyy="5.47393445181174E-05" iyz="-1.17810543722533E-08" izz="6.45340755802902E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/LF_XINGZOU.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.2 0.2 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/LF_XINGZOU.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_LF_xingzou" type="continuous">
+    <origin xyz="-0.0209992771900984 0 -0.0359999720674999" rpy="0 0 0" />
+    <parent link="chassis_LF_NAME_LUN" />
+    <child link="chassis_LF_XINGZOU" />
+    <axis xyz="0 -1 0" />
+  </joint>
+  <link name="chassis_LB_NAME_LUN">
+    <inertial>
+      <origin xyz="-0.010507188699285 -0.00994343110189372 -0.034803960545438" rpy="0 0 0" />
+      <mass value="0.330847413466378" />
+      <inertia ixx="0.000137057107337231" ixy="-3.93725994769858E-08" ixz="-1.81416544653443E-06" iyy="0.000127373359977417" iyz="-1.54034827810107E-08" izz="0.000126128042421058" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/LB_NAME_LUN.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.2 0.2 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/LB_NAME_LUN.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_LB_zhuan_lun" type="continuous">
+    <origin xyz="-0.716851880926358 0.169999999999996 0.0109597876249448" rpy="0 -0.00100584069634584 0" />
+    <parent link="base_link" />
+    <child link="chassis_LB_NAME_LUN" />
+    <axis xyz="0 0 -1" />
+  </joint>
+  <link name="chassis_LB_XINGZOU">
+    <inertial>
+      <origin xyz="0.00802436289252584 -8.73509704950592E-05 0.0150969232062514" rpy="0 0 0" />
+      <mass value="0.146815806757497" />
+      <inertia ixx="4.60142293801276E-05" ixy="-3.69168890968845E-08" ixz="-1.92321612710863E-06" iyy="5.47393468421717E-05" iyz="-1.17814897610843E-08" izz="6.45340782914297E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/LB_XINGZOU.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.2 0.2 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/LB_XINGZOU.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_LB_xingzou" type="continuous">
+    <origin xyz="-0.0209992771900984 0 -0.0359999720674997" rpy="0 0 0" />
+    <parent link="chassis_LB_NAME_LUN" />
+    <child link="chassis_LB_XINGZOU" />
+    <axis xyz="0 -1 0" />
+  </joint>
+  <link name="chassis_RF_NAME_LUN">
+    <inertial>
+      <origin xyz="-0.0105071060407693 -0.00994347299041658 -0.0348039765732411" rpy="0 0 0" />
+      <mass value="0.330848457370172" />
+      <inertia ixx="0.000137057115261014" ixy="-3.93952152976344E-08" ixz="-1.81419323247325E-06" iyy="0.000127373826407609" iyz="-1.54094094568037E-08" izz="0.000126128519697673" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/RF_NAME_LUN.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.2 0.2 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/RF_NAME_LUN.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_RF_zhuan_lun" type="continuous">
+    <origin xyz="-0.216894146462788 -0.22 0.0109999999999897" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="chassis_RF_NAME_LUN" />
+    <axis xyz="0 0 -1" />
+  </joint>
+  <link name="chassis_RF_XINGZOU">
+    <inertial>
+      <origin xyz="0.00802436206398224 -8.73509921423682E-05 0.0150969218211376" rpy="0 0 0" />
+      <mass value="0.146815801979751" />
+      <inertia ixx="4.60142289578857E-05" ixy="-3.69171960283115E-08" ixz="-1.92321573499179E-06" iyy="5.47393446423491E-05" iyz="-1.17810613768327E-08" izz="6.45340756384903E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/RF_XINGZOU.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.2 0.2 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/RF_XINGZOU.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_RF_xingzou" type="continuous">
+    <origin xyz="-0.0209992771900984 0 -0.0359999720674999" rpy="0 0 0" />
+    <parent link="chassis_RF_NAME_LUN" />
+    <child link="chassis_RF_XINGZOU" />
+    <axis xyz="0 -1 0" />
+  </joint>
+  <link name="chassis_RB_NAME_LUN">
+    <inertial>
+      <origin xyz="-0.010507148401504 -0.00994341386530258 -0.0348039429360263" rpy="0 0 0" />
+      <mass value="0.330846354082537" />
+      <inertia ixx="0.000137056633506187" ixy="-3.9394766403245E-08" ixz="-1.81416003522566E-06" iyy="0.00012737334584237" iyz="-1.54333579945027E-08" izz="0.000126127564331885" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/RB_NAME_LUN.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.2 0.2 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/RB_NAME_LUN.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_RB_zhuan_lun" type="continuous">
+    <origin xyz="-0.716851880926356 -0.220000000000001 0.0109597876249439" rpy="0 -0.00100584069634584 0" />
+    <parent link="base_link" />
+    <child link="chassis_RB_NAME_LUN" />
+    <axis xyz="0 0 -1" />
+  </joint>
+  <link name="chassis_RB_XINGZOU">
+    <inertial>
+      <origin xyz="0.0080244143665783 -8.72412375495374E-05 0.0150970215457109" rpy="0 0 0" />
+      <mass value="0.146814757355181" />
+      <inertia ixx="4.60137600624137E-05" ixy="-3.69398130354971E-08" ixz="-1.92321099071437E-06" iyy="5.47393359087329E-05" iyz="-1.18102733697473E-08" izz="6.45336021473138E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/RB_XINGZOU.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.2 0.2 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/chassis/RB_XINGZOU.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="chassis_RB_xingzou" type="continuous">
+    <origin xyz="-0.0209992771900984 0 -0.0359999720674997" rpy="0 0 0" />
+    <parent link="chassis_RB_NAME_LUN" />
+    <child link="chassis_RB_XINGZOU" />
+    <axis xyz="0 -1 0" />
+  </joint>
+  <link name="h75_base_link">
+    <inertial>
+      <origin xyz="0.0008660982605677082 1.1238127688875738e-07 -0.21655928615328585" rpy="0 0 0" />
+      <mass value="4.217376" />
+      <inertia ixx="0.1467150052996059" ixy="1.8170968464052093e-08" ixz="-0.0011632629694757197" iyy="0.14721621138776736" iyz="4.307597458576949e-09" izz="0.005262767744164189" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/base_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="d435_head_bracket">
+    <inertial>
+      <origin xyz="0.0132882111582979 0 0.0871551827692795" rpy="0 0 0" />
+      <mass value="0.20519" />
+      <inertia ixx="0.000323767822957555" ixy="0" ixz="-6.41372997562579e-05" iyy="0.000343618973841222" iyz="0" izz="8.17010642170008e-05" />
+    </inertial>
+    <visual name="d435_head_mount_shoe">
+      <origin xyz="0 0 0.034" rpy="0 0 0" />
+      <geometry>
+        <box size="0.046 0.058 0.008" />
+      </geometry>
+      <material name="d435_head_mount_shoe_material">
+        <color rgba="0.12 0.14 0.17 1" />
+      </material>
+    </visual>
+    <collision name="d435_head_mount_shoe">
+      <origin xyz="0 0 0.034" rpy="0 0 0" />
+      <geometry>
+        <box size="0.046 0.058 0.008" />
+      </geometry>
+    </collision>
+    <visual name="d435_head_mount_post">
+      <origin xyz="0.01 0 0.086" rpy="0 0 0" />
+      <geometry>
+        <box size="0.03 0.04 0.1" />
+      </geometry>
+      <material name="d435_head_mount_post_material">
+        <color rgba="0.12 0.14 0.17 1" />
+      </material>
+    </visual>
+    <collision name="d435_head_mount_post">
+      <origin xyz="0.01 0 0.086" rpy="0 0 0" />
+      <geometry>
+        <box size="0.03 0.04 0.1" />
+      </geometry>
+    </collision>
+    <visual name="d435_head_mount_strut">
+      <origin xyz="0.03794109627859 0 0.1480589037214" rpy="0 0.7853981633974 0" />
+      <geometry>
+        <box size="0.04 0.028 0.014" />
+      </geometry>
+      <material name="d435_head_mount_strut_material">
+        <color rgba="0.12 0.14 0.17 1" />
+      </material>
+    </visual>
+    <collision name="d435_head_mount_strut">
+      <origin xyz="0.03794109627859 0 0.1480589037214" rpy="0 0.7853981633974 0" />
+      <geometry>
+        <box size="0.04 0.028 0.014" />
+      </geometry>
+    </collision>
+    <visual name="d435_head_mount_plate">
+      <origin xyz="0.05420455224588 0 0.1317954477541" rpy="0 0.7853981633974 0" />
+      <geometry>
+        <box size="0.006 0.054 0.022" />
+      </geometry>
+      <material name="d435_head_mount_plate_material">
+        <color rgba="0.12 0.14 0.17 1" />
+      </material>
+    </visual>
+    <collision name="d435_head_mount_plate">
+      <origin xyz="0.05420455224588 0 0.1317954477541" rpy="0 0.7853981633974 0" />
+      <geometry>
+        <box size="0.006 0.054 0.022" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="d435_head_bracket_joint" type="fixed">
+    <parent link="h75_base_link" />
+    <child link="d435_head_bracket" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="L1_Link">
+    <inertial>
+      <origin xyz="-8.069E-08 0.060137 2.3097E-07" rpy="0 0 0" />
+      <mass value="2.2476" />
+      <inertia ixx="0.0012556" ixy="2.9222E-10" ixz="-2.7392E-09" iyy="0.00084594" iyz="4.1214E-09" izz="0.0010404" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L1_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L1_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L1_Joint" type="revolute">
+    <origin xyz="0 0.20428 0" rpy="0 0 0" />
+    <parent link="h75_base_link" />
+    <child link="L1_Link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-3.1" upper="3.1" effort="52" velocity="3.14" />
+  </joint>
+  <link name="L2_Link">
+    <inertial>
+      <origin xyz="-0.035294 1.296E-07 -0.076726" rpy="0 0 0" />
+      <mass value="2.1979" />
+      <inertia ixx="0.0063919" ixy="2.0898E-08" ixz="-2.805E-06" iyy="0.0070646" iyz="-4.0815E-08" izz="0.0026534" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L2_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L2_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L2_Joint" type="revolute">
+    <origin xyz="0.0355 0.066718 0" rpy="0 0 0" />
+    <parent link="L1_Link" />
+    <child link="L2_Link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.15" upper="3.14" effort="52" velocity="3.14" />
+  </joint>
+  <link name="L3_Link">
+    <inertial>
+      <origin xyz="0.0076631 2.9686E-05 -0.079761" rpy="0 0 0" />
+      <mass value="2.133" />
+      <inertia ixx="0.0032924" ixy="1.1536E-07" ixz="0.00039318" iyy="0.0035763" iyz="8.6404E-07" izz="0.0013744" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L3_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L3_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L3_Joint" type="revolute">
+    <origin xyz="-0.0355000000000005 0 -0.179" rpy="0 0 0" />
+    <parent link="L2_Link" />
+    <child link="L3_Link" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.1" upper="3.1" effort="31" velocity="1.83" />
+  </joint>
+  <link name="L4_Link">
+    <inertial>
+      <origin xyz="-0.02 0.0275 -0.083" rpy="0 0 0" />
+      <mass value="1.2281" />
+      <inertia ixx="4.6898E-06" ixy="-9.4166E-36" ixz="1.5922E-21" iyy="4.6898E-06" iyz="-1.375E-20" izz="8.9836E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L4_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L4_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L4_Joint" type="revolute">
+    <origin xyz="0.02 -0.0285 -0.131" rpy="0 0 0" />
+    <parent link="L3_Link" />
+    <child link="L4_Link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.27" upper="0.44" effort="31" velocity="1.83" />
+  </joint>
+  <link name="L5_Link">
+    <inertial>
+      <origin xyz="0.00024445 -0.001368 -0.059891" rpy="0 0 0" />
+      <mass value="1.1864" />
+      <inertia ixx="0.0015532" ixy="-7.1422E-06" ixz="1.0971E-05" iyy="0.0012463" iyz="-5.2145E-05" izz="0.00082966" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L5_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L5_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L5_Joint" type="revolute">
+    <origin xyz="-0.02 0.0275 -0.148" rpy="0 0 0" />
+    <parent link="L4_Link" />
+    <child link="L5_Link" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.1" upper="3.1" effort="10" velocity="3.14" />
+  </joint>
+  <link name="L6_Link">
+    <inertial>
+      <origin xyz="-2.964E-05 0.03791 2.3992E-08" rpy="0 0 0" />
+      <mass value="0.85716" />
+      <inertia ixx="0.00019866" ixy="3.5749E-07" ixz="-4.8427E-11" iyy="0.00020263" iyz="-8.758E-11" izz="0.000206" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L6_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L6_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L6_Joint" type="revolute">
+    <origin xyz="0 -0.038 -0.151" rpy="0 0 0" />
+    <parent link="L5_Link" />
+    <child link="L6_Link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.05" upper="1.05" effort="10" velocity="3.14" />
+  </joint>
+  <link name="L7_Link">
+    <inertial>
+      <origin xyz="-0.034105 6.6777E-05 -0.020554" rpy="0 0 0" />
+      <mass value="0.26089" />
+      <inertia ixx="0.00026506" ixy="-1.7307E-09" ixz="-1.0571E-05" iyy="0.00042544" iyz="6.0554E-07" izz="0.00027309" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L7_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L7_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L7_Joint" type="revolute">
+    <origin xyz="0.03325 0.038 0" rpy="0 0 0" />
+    <parent link="L6_Link" />
+    <child link="L7_Link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.8" upper="0.8" effort="10" velocity="3.14" />
+  </joint>
+  <link name="L8_Link">
+    <inertial>
+      <origin xyz="0.028799323140785336 3.157632182982346e-17 0.04550837102017044" rpy="0 0 0" />
+      <mass value="0.03837090179508525" />
+      <inertia ixx="1.54245753711359e-05" ixy="3.489360389597696e-20" ixz="-4.973005553934535e-06" iyy="1.677039853847222e-05" iyz="5.495674408761142e-20" izz="1.180896792955936e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L8_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.501960784313725 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/L8_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L8_Joint" type="fixed">
+    <origin xyz="-0.03325 0 -0.0963" rpy="0 0 0" />
+    <parent link="L7_Link" />
+    <child link="L8_Link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="R1_Link">
+    <inertial>
+      <origin xyz="8.069E-08 -0.058419 2.3097E-07" rpy="0 0 0" />
+      <mass value="2.2476" />
+      <inertia ixx="0.0012556" ixy="2.9222E-10" ixz="2.7392E-09" iyy="0.00084594" iyz="-4.1214E-09" izz="0.0010404" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R1_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R1_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R1_Joint" type="revolute">
+    <origin xyz="0 -0.206 0" rpy="0 0 0" />
+    <parent link="h75_base_link" />
+    <child link="R1_Link" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-3.1" upper="3.1" effort="52" velocity="3.14" />
+  </joint>
+  <link name="R2_Link">
+    <inertial>
+      <origin xyz="-0.035794 1.2961E-07 -0.076726" rpy="0 0 0" />
+      <mass value="2.1979" />
+      <inertia ixx="0.0063919" ixy="2.0823E-08" ixz="-2.805E-06" iyy="0.0070646" iyz="-4.0816E-08" izz="0.0026534" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R2_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R2_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R2_Joint" type="revolute">
+    <origin xyz="0.036 -0.065 0" rpy="0 0 0" />
+    <parent link="R1_Link" />
+    <child link="R2_Link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-3.14" upper="0.15" effort="52" velocity="3.14" />
+  </joint>
+  <link name="R3_Link">
+    <inertial>
+      <origin xyz="0.0076631 2.9686E-05 -0.079761" rpy="0 0 0" />
+      <mass value="2.133" />
+      <inertia ixx="0.0032924" ixy="1.1536E-07" ixz="0.00039318" iyy="0.0035763" iyz="8.6404E-07" izz="0.0013744" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R3_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R3_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R3_Joint" type="revolute">
+    <origin xyz="-0.036 0 -0.179" rpy="0 0 0" />
+    <parent link="R2_Link" />
+    <child link="R3_Link" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.1" upper="3.1" effort="31" velocity="1.83" />
+  </joint>
+  <link name="R4_Link">
+    <inertial>
+      <origin xyz="-0.013849 0.029502 -0.084533" rpy="0 0 0" />
+      <mass value="1.2281" />
+      <inertia ixx="1.9883E-05" ixy="-1.4996E-10" ixz="7.1745E-09" iyy="2.7251E-05" iyz="1.9923E-09" izz="1.4458E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R4_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R4_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R4_Joint" type="revolute">
+    <origin xyz="0.02 -0.029 -0.131" rpy="0 0 0" />
+    <parent link="R3_Link" />
+    <child link="R4_Link" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.44" upper="2.27" effort="31" velocity="1.83" />
+  </joint>
+  <link name="R5_Link">
+    <inertial>
+      <origin xyz="0.00023382 0.003425 -0.061606" rpy="0 0 0" />
+      <mass value="1.1864" />
+      <inertia ixx="0.0016378" ixy="7.2996E-06" ixz="1.0823E-05" iyy="0.0013036" iyz="8.0271E-05" izz="0.00086785" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R5_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R5_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R5_Joint" type="revolute">
+    <origin xyz="-0.02 0.029 -0.148" rpy="0 0 0" />
+    <parent link="R4_Link" />
+    <child link="R5_Link" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.1" upper="3.1" effort="10" velocity="3.14" />
+  </joint>
+  <link name="R6_Link">
+    <inertial>
+      <origin xyz="-3.1871E-05 -0.037909 -2.062E-08" rpy="0 0 0" />
+      <mass value="0.85716" />
+      <inertia ixx="0.00019869" ixy="-3.5673E-07" ixz="5.6982E-11" iyy="0.00020265" iyz="-1.2432E-10" izz="0.00020602" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R6_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R6_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R6_Joint" type="revolute">
+    <origin xyz="0 0.038 -0.151" rpy="0 0 0" />
+    <parent link="R5_Link" />
+    <child link="R6_Link" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-1.05" upper="1.05" effort="10" velocity="3.14" />
+  </joint>
+  <link name="R7_Link">
+    <inertial>
+      <origin xyz="-0.034665 -5.9867E-05 -0.018795" rpy="0 0 0" />
+      <mass value="0.26089" />
+      <inertia ixx="0.00027562" ixy="8.2073E-09" ixz="-9.6388E-06" iyy="0.00044818" iyz="-6.1212E-07" izz="0.00029256" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R7_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R7_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R7_Joint" type="revolute">
+    <origin xyz="0.03325 -0.038 0" rpy="0 0 0" />
+    <parent link="R6_Link" />
+    <child link="R7_Link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.8" upper="0.8" effort="10" velocity="3.14" />
+  </joint>
+  <link name="R8_Link">
+    <inertial>
+      <origin xyz="0.028799323140785336 0.0 0.04550837102017043" rpy="0 0 0" />
+      <mass value="0.03837090179508525" />
+      <inertia ixx="1.5424575371135935e-05" ixy="2.20921924138708e-37" ixz="-4.9730055539345516e-06" iyy="1.677039853847226e-05" iyz="4.12083566794589e-23" izz="1.1808967929559367e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R8_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.501960784313725 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/R8_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R8_Joint" type="fixed">
+    <origin xyz="-0.03325 0 -0.0963" rpy="0 0 0" />
+    <parent link="R7_Link" />
+    <child link="R8_Link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <joint name="h75_mount_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="h75_base_link" />
+    <origin xyz="-0.466894146462788 -0.025 1.3103457987308502" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0.0" upper="0.3" effort="2500" velocity="0.06" />
+    <dynamics damping="150" friction="5" />
+  </joint>
+  <link name="L_gripper_palm">
+    <inertial>
+      <origin xyz="0.041697 2.4368E-05 0.00014464" rpy="0 0 0" />
+      <mass value="0.44089" />
+      <inertia ixx="0.00038" ixy="0.00000" ixz="0.00000" iyy="0.00028" iyz="0.00000" izz="0.00050" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link6.STL" />
+      </geometry>
+      <material name="robodojo_x5_black">
+        <color rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L_gripper_mount" type="fixed">
+    <parent link="L8_Link" />
+    <child link="L_gripper_palm" />
+    <origin xyz="0 0 0" rpy="0 1.570796326795 0" />
+  </joint>
+  <link name="L_gripper_left">
+    <inertial>
+      <origin xyz="-0.00035522 -0.007827 -0.0029883" rpy="0 0 0" />
+      <mass value="0.064798" />
+      <inertia ixx="0.00002" ixy="0.00000" ixz="0.00000" iyy="0.00003" iyz="0.00000" izz="0.00003" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link7.STL" />
+      </geometry>
+      <material name="robodojo_x5_black">
+        <color rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L_gripper_left_joint" type="prismatic">
+    <parent link="L_gripper_palm" />
+    <child link="L_gripper_left" />
+    <origin xyz="0.08657 0.024896 -0.0002436" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="0.044" effort="35" velocity="0.08" />
+    <dynamics damping="1" friction="0.1" />
+  </joint>
+  <link name="L_gripper_right">
+    <inertial>
+      <origin xyz="-0.00035522 0.0078277 0.0024201" rpy="0 0 0" />
+      <mass value="0.064798" />
+      <inertia ixx="0.00002" ixy="0.00000" ixz="0.00000" iyy="0.00003" iyz="0.00000" izz="0.00003" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link8.STL" />
+      </geometry>
+      <material name="robodojo_x5_black">
+        <color rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link8.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="L_gripper_right_joint" type="prismatic">
+    <parent link="L_gripper_palm" />
+    <child link="L_gripper_right" />
+    <origin xyz="0.08657 -0.0249 -0.00024366" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.044" effort="35" velocity="0.08" />
+    <dynamics damping="1" friction="0.1" />
+  </joint>
+  <link name="R_gripper_palm">
+    <inertial>
+      <origin xyz="0.041697 2.4368E-05 0.00014464" rpy="0 0 0" />
+      <mass value="0.44089" />
+      <inertia ixx="0.00038" ixy="0.00000" ixz="0.00000" iyy="0.00028" iyz="0.00000" izz="0.00050" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link6.STL" />
+      </geometry>
+      <material name="robodojo_x5_black">
+        <color rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R_gripper_mount" type="fixed">
+    <parent link="R8_Link" />
+    <child link="R_gripper_palm" />
+    <origin xyz="0 0 0" rpy="0 1.570796326795 0" />
+  </joint>
+  <link name="R_gripper_left">
+    <inertial>
+      <origin xyz="-0.00035522 -0.007827 -0.0029883" rpy="0 0 0" />
+      <mass value="0.064798" />
+      <inertia ixx="0.00002" ixy="0.00000" ixz="0.00000" iyy="0.00003" iyz="0.00000" izz="0.00003" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link7.STL" />
+      </geometry>
+      <material name="robodojo_x5_black">
+        <color rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R_gripper_left_joint" type="prismatic">
+    <parent link="R_gripper_palm" />
+    <child link="R_gripper_left" />
+    <origin xyz="0.08657 0.024896 -0.0002436" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="0.044" effort="35" velocity="0.08" />
+    <dynamics damping="1" friction="0.1" />
+  </joint>
+  <link name="R_gripper_right">
+    <inertial>
+      <origin xyz="-0.00035522 0.0078277 0.0024201" rpy="0 0 0" />
+      <mass value="0.064798" />
+      <inertia ixx="0.00002" ixy="0.00000" ixz="0.00000" iyy="0.00003" iyz="0.00000" izz="0.00003" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link8.STL" />
+      </geometry>
+      <material name="robodojo_x5_black">
+        <color rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/robodojo_x5/link8.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="R_gripper_right_joint" type="prismatic">
+    <parent link="R_gripper_palm" />
+    <child link="R_gripper_right" />
+    <origin xyz="0.08657 -0.0249 -0.00024366" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.044" effort="35" velocity="0.08" />
+    <dynamics damping="1" friction="0.1" />
+  </joint>
+  <link name="lift_fixed_sleeve">
+    <inertial>
+      <origin xyz="0 0 -0.01391781643564" rpy="0 0 0" />
+      <mass value="3" />
+      <inertia ixx="0.1607203411604" ixy="0" ixz="0" iyy="0.1597195108499" iyz="0" izz="0.01670103172076" />
+    </inertial>
+    <visual name="lift_sleeve_front">
+      <origin xyz="0.0665 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.017 0.15 0.7528458034992" />
+      </geometry>
+      <material name="lift_sleeve_front_material">
+        <color rgba="0.20 0.23 0.28 1" />
+      </material>
+    </visual>
+    <collision name="lift_sleeve_front">
+      <origin xyz="0.0665 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.017 0.15 0.7528458034992" />
+      </geometry>
+    </collision>
+    <visual name="lift_sleeve_rear">
+      <origin xyz="-0.0665 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.017 0.15 0.7528458034992" />
+      </geometry>
+      <material name="lift_sleeve_rear_material">
+        <color rgba="0.20 0.23 0.28 1" />
+      </material>
+    </visual>
+    <collision name="lift_sleeve_rear">
+      <origin xyz="-0.0665 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.017 0.15 0.7528458034992" />
+      </geometry>
+    </collision>
+    <visual name="lift_sleeve_left">
+      <origin xyz="0 0.0615 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.116 0.027 0.7528458034992" />
+      </geometry>
+      <material name="lift_sleeve_left_material">
+        <color rgba="0.20 0.23 0.28 1" />
+      </material>
+    </visual>
+    <collision name="lift_sleeve_left">
+      <origin xyz="0 0.0615 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.116 0.027 0.7528458034992" />
+      </geometry>
+    </collision>
+    <visual name="lift_sleeve_right">
+      <origin xyz="0 -0.0615 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.116 0.027 0.7528458034992" />
+      </geometry>
+      <material name="lift_sleeve_right_material">
+        <color rgba="0.20 0.23 0.28 1" />
+      </material>
+    </visual>
+    <collision name="lift_sleeve_right">
+      <origin xyz="0 -0.0615 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.116 0.027 0.7528458034992" />
+      </geometry>
+    </collision>
+    <visual name="lift_sleeve_foot_plate">
+      <origin xyz="0 0 -0.3814229017496" rpy="0 0 0" />
+      <geometry>
+        <box size="0.18 0.18 0.01" />
+      </geometry>
+      <material name="lift_sleeve_foot_plate_material">
+        <color rgba="0.20 0.23 0.28 1" />
+      </material>
+    </visual>
+    <collision name="lift_sleeve_foot_plate">
+      <origin xyz="0 0 -0.3814229017496" rpy="0 0 0" />
+      <geometry>
+        <box size="0.18 0.18 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lift_sleeve_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="lift_fixed_sleeve" />
+    <origin xyz="-0.4668941464628 -0.025 0.5439229017496" rpy="0 0 0" />
+  </joint>
+  <link name="d435_head_link">
+    <inertial>
+      <mass value="0.075" />
+      <inertia ixx="5.453125e-05" iyy="7.828140625e-06" izz="5.4546890625e-05" ixy="0" ixz="0" iyz="0" />
+      <origin xyz="-0.00822735 -0.0175 0" rpy="0 0 0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/realsense/d435.dae" />
+      </geometry>
+      <origin xyz="0.0043 -0.0175 0" rpy="1.5707963267948966 0 1.5707963267948966" />
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.02505 0.09 0.025" />
+      </geometry>
+      <origin xyz="-0.00822735 -0.0175 0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="d435_head_mount" type="fixed">
+    <parent link="h75_base_link" />
+    <child link="d435_head_link" />
+    <origin xyz="0.071 0.0175 0.115" rpy="0 0.7853981633974 0" />
+  </joint>
+  <link name="d435_head_optical" />
+  <joint name="d435_head_optical_joint" type="fixed">
+    <parent link="d435_head_link" />
+    <child link="d435_head_optical" />
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+  <link name="d435_head_color_optical" />
+  <joint name="d435_head_color_optical_joint" type="fixed">
+    <parent link="d435_head_link" />
+    <child link="d435_head_color_optical" />
+    <origin xyz="0 0.015 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+  <link name="d435_head_infra2_optical" />
+  <joint name="d435_head_infra2_optical_joint" type="fixed">
+    <parent link="d435_head_link" />
+    <child link="d435_head_infra2_optical" />
+    <origin xyz="0 -0.05 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+  <link name="d435_left_wrist_flange_collar">
+    <inertial>
+      <origin xyz="0.02634636743407 0.0003019235432552 -0.002950313360831" rpy="0 0 0" />
+      <mass value="0.0444312038531" />
+      <inertia ixx="1.839658494709e-05" ixy="-4.045057491691e-07" ixz="2.81378591226e-06" iyy="5.298873007055e-05" iyz="1.459444536345e-07" izz="6.963128313348e-05" />
+    </inertial>
+    <visual name="d435_left_wrist_flange_collar">
+      <geometry>
+        <mesh filename="../meshes/realsense/d435_h75_flange_collar.stl" />
+      </geometry>
+      <material name="d435_flange_collar_material">
+        <color rgba="0.12 0.14 0.17 1" />
+      </material>
+    </visual>
+    <collision name="d435_left_wrist_flange_collar">
+      <geometry>
+        <mesh filename="../meshes/realsense/d435_h75_flange_collar.stl" />
+      </geometry>
+    </collision>
+    <visual name="d435_left_wrist_angle_adapter">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/realsense/d435_h75_wrist_angle_adapter.stl" />
+      </geometry>
+      <material name="d435_left_wrist_angle_adapter_material">
+        <color rgba="0.12 0.14 0.17 1" />
+      </material>
+    </visual>
+    <collision name="d435_left_wrist_angle_adapter">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/realsense/d435_h75_wrist_angle_adapter.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="d435_left_wrist_flange_collar_joint" type="fixed">
+    <parent link="L8_Link" />
+    <child link="d435_left_wrist_flange_collar" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="d435_left_wrist_link">
+    <inertial>
+      <mass value="0.075" />
+      <inertia ixx="5.453125e-05" iyy="7.828140625e-06" izz="5.4546890625e-05" ixy="0" ixz="0" iyz="0" />
+      <origin xyz="-0.00822735 -0.0175 0" rpy="0 0 0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/realsense/d435.dae" />
+      </geometry>
+      <origin xyz="0.0043 -0.0175 0" rpy="1.5707963267948966 0 1.5707963267948966" />
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.02505 0.09 0.025" />
+      </geometry>
+      <origin xyz="-0.00822735 -0.0175 0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="d435_left_wrist_mount" type="fixed">
+    <parent link="d435_left_wrist_flange_collar" />
+    <child link="d435_left_wrist_link" />
+    <origin xyz="0.05135265747032 0.01536190608086 -0.0358650220676" rpy="-2.869375153608 1.203073514224 -2.850920172677" />
+  </joint>
+  <link name="d435_left_wrist_optical" />
+  <joint name="d435_left_wrist_optical_joint" type="fixed">
+    <parent link="d435_left_wrist_link" />
+    <child link="d435_left_wrist_optical" />
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+  <link name="d435_left_wrist_color_optical" />
+  <joint name="d435_left_wrist_color_optical_joint" type="fixed">
+    <parent link="d435_left_wrist_link" />
+    <child link="d435_left_wrist_color_optical" />
+    <origin xyz="0 0.015 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+  <link name="d435_left_wrist_infra2_optical" />
+  <joint name="d435_left_wrist_infra2_optical_joint" type="fixed">
+    <parent link="d435_left_wrist_link" />
+    <child link="d435_left_wrist_infra2_optical" />
+    <origin xyz="0 -0.05 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+  <link name="d435_right_wrist_flange_collar">
+    <inertial>
+      <origin xyz="0.02634636743407 0.0003019235432552 -0.002950313360831" rpy="0 0 0" />
+      <mass value="0.0444312038531" />
+      <inertia ixx="1.839658494709e-05" ixy="-4.045057491691e-07" ixz="2.81378591226e-06" iyy="5.298873007055e-05" iyz="1.459444536345e-07" izz="6.963128313348e-05" />
+    </inertial>
+    <visual name="d435_right_wrist_flange_collar">
+      <geometry>
+        <mesh filename="../meshes/realsense/d435_h75_flange_collar.stl" />
+      </geometry>
+      <material name="d435_flange_collar_material">
+        <color rgba="0.12 0.14 0.17 1" />
+      </material>
+    </visual>
+    <collision name="d435_right_wrist_flange_collar">
+      <geometry>
+        <mesh filename="../meshes/realsense/d435_h75_flange_collar.stl" />
+      </geometry>
+    </collision>
+    <visual name="d435_right_wrist_angle_adapter">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/realsense/d435_h75_wrist_angle_adapter.stl" />
+      </geometry>
+      <material name="d435_right_wrist_angle_adapter_material">
+        <color rgba="0.12 0.14 0.17 1" />
+      </material>
+    </visual>
+    <collision name="d435_right_wrist_angle_adapter">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/realsense/d435_h75_wrist_angle_adapter.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="d435_right_wrist_flange_collar_joint" type="fixed">
+    <parent link="R8_Link" />
+    <child link="d435_right_wrist_flange_collar" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="d435_right_wrist_link">
+    <inertial>
+      <mass value="0.075" />
+      <inertia ixx="5.453125e-05" iyy="7.828140625e-06" izz="5.4546890625e-05" ixy="0" ixz="0" iyz="0" />
+      <origin xyz="-0.00822735 -0.0175 0" rpy="0 0 0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/realsense/d435.dae" />
+      </geometry>
+      <origin xyz="0.0043 -0.0175 0" rpy="1.5707963267948966 0 1.5707963267948966" />
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.02505 0.09 0.025" />
+      </geometry>
+      <origin xyz="-0.00822735 -0.0175 0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="d435_right_wrist_mount" type="fixed">
+    <parent link="d435_right_wrist_flange_collar" />
+    <child link="d435_right_wrist_link" />
+    <origin xyz="0.05135265747032 0.01536190608086 -0.0358650220676" rpy="-2.869375153608 1.203073514224 -2.850920172677" />
+  </joint>
+  <link name="d435_right_wrist_optical" />
+  <joint name="d435_right_wrist_optical_joint" type="fixed">
+    <parent link="d435_right_wrist_link" />
+    <child link="d435_right_wrist_optical" />
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+  <link name="d435_right_wrist_color_optical" />
+  <joint name="d435_right_wrist_color_optical_joint" type="fixed">
+    <parent link="d435_right_wrist_link" />
+    <child link="d435_right_wrist_color_optical" />
+    <origin xyz="0 0.015 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+  <link name="d435_right_wrist_infra2_optical" />
+  <joint name="d435_right_wrist_infra2_optical_joint" type="fixed">
+    <parent link="d435_right_wrist_link" />
+    <child link="d435_right_wrist_infra2_optical" />
+    <origin xyz="0 -0.05 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+</robot>

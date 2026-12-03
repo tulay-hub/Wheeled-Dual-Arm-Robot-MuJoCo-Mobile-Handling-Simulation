@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.act-venv/
+.env
+openlet_sim/outputs/
+/整机urdf/meshes/*_Link.STL
+/整机urdf/meshes/base_link.STL
+/openlet_sim/official_scene2/task2.xml
+/openlet_sim/official_scene2/task2_randomization.json
+/openlet_sim/official_scene2/textures/
